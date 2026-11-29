@@ -1,0 +1,6 @@
+{
+  "name": "AI Research Studio",
+  "description": "Hệ thống nghiên cứu khoa học chuyên sâu tích hợp AI với quy trình 6 lớp chuẩn học thuật",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
